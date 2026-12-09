@@ -1,0 +1,1 @@
+{"name":"Coffee.Ok","short_name":"Coffee.Ok","description":"Кофейня Coffee.Ok: меню V60, заказ по номеру, бронь столика","start_url":"/","display":"standalone","background_color":"#f4f0e8","theme_color":"#f4f0e8","lang":"ru","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}

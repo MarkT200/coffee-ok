@@ -1,0 +1,25 @@
+{
+  "name": "coffee-ok",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coffee.Ok — приложение кофейни в японском минималистичном стиле (V60, заказы по номеру, брони, роли)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node server/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
